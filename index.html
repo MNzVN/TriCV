@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Sinh viên Công nghệ Thông tin</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f2f2;
+        }
+
+        .cv-container {
+            width: 900px;
+            margin: 30px auto;
+            display: flex;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* CỘT TRÁI */
+        .left {
+            width: 35%;
+            background-color: #1e90ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* ẢNH ĐẠI DIỆN */
+        .avatar {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .left h2 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .job {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .left h3 {
+            border-bottom: 1px solid white;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            text-align: left;
+        }
+
+        .left p,
+        .left ul {
+            text-align: left;
+        }
+
+        .left ul {
+            list-style: square;
+            margin-left: 20px;
+        }
+
+        /* CỘT PHẢI */
+        .right {
+            width: 65%;
+            padding: 20px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .right h3 {
+            color: #1e90ff;
+            margin-bottom: 10px;
+        }
+
+        .right ul {
+            margin-left: 20px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="cv-container">
+
+    <!-- CỘT TRÁI -->
+    <aside class="left">
+
+        <!-- ẢNH ĐẠI DIỆN -->
+        <div class="avatar">
+            <img src="C:\Users\Asus\OneDrive\Hình ảnh\Trí đẹp trai.jpg" alt="Ảnh đại diện">
+        </div>
+
+        <h2>LÊ MINH TRÍ</h2>
+        <p class="job">Sinh viên Công nghệ Thông tin</p>
+
+        <div class="section">
+            <h3>Thông tin cá nhân</h3>
+            <p>📧 Email: example@gmail.com</p>
+            <p>📞 SĐT: 0123 456 789</p>
+            <p>📍 Địa chỉ: TP.HCM</p>
+        </div>
+
+        <div class="section">
+            <h3>Kỹ năng</h3>
+            <ul>
+                <li>HTML, CSS cơ bản</li>
+                <li>JavaScript cơ bản</li>
+                <li>C/C++</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>Sở thích</h3>
+            <ul>
+                <li>Lập trình</li>
+                <li>Thiết kế web</li>
+                <li>Đọc sách công nghệ</li>
+                <li>Chơi game</li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- CỘT PHẢI -->
+    <main class="right">
+
+        <div class="section">
+            <h3>Trình độ học vấn</h3>
+            <p><strong>Đại học / Cao đẳng Công nghệ Thông tin</strong></p>
+            <p>Chuyên ngành: Công nghệ Thông tin</p>
+            <p>2022 - 2026</p>
+        </div>
+
+        <div class="section">
+            <h3>Chứng chỉ</h3>
+            <ul>
+                <li>Chứng chỉ Tin học cơ bản</li>
+                <li>HTML & CSS (Online)</li>
+                <li>Python cơ bản</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>Portfolio</h3>
+            <ul>
+                <li>Website cá nhân bằng HTML & CSS</li>
+                <li>Trang web giới thiệu sản phẩm</li>
+                <li>Mini Game JavaScript</li>
+            </ul>
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
